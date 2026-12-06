@@ -1,11 +1,11 @@
-[Project homepage](https://github.com/peter88213/nv_dark) > User guide
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_dark plugin](../) > User guide
 
 ---
 
 # User guide
 
 This page refers to the latest 
-[nv_dark](https://github.com/peter88213/nv_dark/) release.
+[nv_dark](../) release.
 You can open it with **Help > nv_dark plugine help**.
 
 ---
@@ -23,4 +23,4 @@ After uninstalling the *nv_dark* plugin via the plugin manager, restart *novelib
 
 ---
 
-Copyright (c) 2025 by Peter Triesberger. All rights reserved.
+Copyright (c) 2025-2026 by Peter Triesberger. All rights reserved.
